@@ -1,0 +1,41 @@
+body {
+  background-color: #1e2140;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.clock-container {
+  text-align: center;
+  border: 4px solid #d14d4d;
+  padding: 30px;
+  border-radius: 50px;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.control-group h2 {
+  font-size: 1.2rem;
+}
+
+button {
+  background: none;
+  border: 1px solid white;
+  color: white;
+  padding: 10px 15px;
+  margin: 0 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
